@@ -5,6 +5,9 @@ export const coverPhoto = "/imagenes/portada.jpg";
 export const coverPhotoMobile = "/imagenes/portada-chica.jpg";
 export const mainConsultoryPhoto = "/imagenes/consultorioprincipal.png";
 export const receptionPhoto = "/imagenes/secretaria.jpeg";
+export const whiteningRobotPhoto = "/imagenes/robot-blanqueamiento.jpg";
+export const whiteningSealYears = "/imagenes/sello-15-anos.png";
+export const whiteningSealAward = "/imagenes/sello-top-award.png";
 
 export const navLinks = [
   { label: "La Clínica", href: "#clinica" },
@@ -81,6 +84,21 @@ export const facilities = [
     description:
       "Tecnología clínica avanzada en un ambiente higiénico, cómodo y pensado para su tranquilidad.",
     image: "/imagenes/consultorio3Nuevo.jpeg",
+  },
+];
+
+export const whiteningBenefits = [
+  {
+    title: "Indoloro",
+    text: "Un tratamiento pensado para que se sienta cómodo durante toda la sesión.",
+  },
+  {
+    title: "Sin sensibilidad",
+    text: "Tecnología orientada a un tono más luminoso, cuidando la sensibilidad dental.",
+  },
+  {
+    title: "Resultados sorprendentes",
+    text: "Una sonrisa más luminosa, con un cambio que puede notarse en la sesión.",
   },
 ];
 

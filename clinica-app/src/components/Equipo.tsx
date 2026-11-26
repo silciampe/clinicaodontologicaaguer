@@ -42,13 +42,27 @@ export default function Equipo() {
           initial={{ opacity: 0, y: 24 }}
           animate={inView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.7, delay: 0.15 }}
-          className="section-gap overflow-hidden rounded-[20px] shadow-[var(--shadow-soft)]"
+          className="section-gap relative overflow-hidden rounded-[20px] bg-[#e7f3fb] shadow-[var(--shadow-soft)]"
         >
-          <img
-            src={teamPhoto}
-            alt="Od. Pablo Aguer, Od. Matías Ponti y Dra. María Eugenia Ferrari"
-            className="aspect-[21/9] w-full object-cover object-[center_30%] sm:aspect-[2.4/1]"
-          />
+          <div
+            className="pointer-events-none absolute inset-0 hidden md:block"
+            aria-hidden="true"
+          >
+            <img
+              src={teamPhoto}
+              alt=""
+              className="h-full w-full scale-110 object-cover object-center blur-2xl saturate-110"
+            />
+            <div className="absolute inset-0 bg-linear-to-r from-[#e7f3fb]/85 via-white/25 to-[#e7f3fb]/85" />
+          </div>
+
+          <div className="relative flex justify-center md:px-8 md:py-8">
+            <img
+              src={teamPhoto}
+              alt="Od. Pablo Aguer, Od. Matías Ponti y Dra. María Eugenia Ferrari"
+              className="h-auto w-full object-contain md:h-[36rem] md:w-auto md:rounded-[16px] md:shadow-[0_18px_50px_rgba(15,23,42,0.2)] lg:h-[40rem]"
+            />
+          </div>
         </motion.div>
 
         <motion.div

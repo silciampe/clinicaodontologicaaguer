@@ -4,6 +4,7 @@ import LaClinica from "./components/LaClinica";
 import Equipo from "./components/Equipo";
 import Filosofia from "./components/Filosofia";
 import Instalaciones from "./components/Instalaciones";
+import Blanqueamiento from "./components/Blanqueamiento";
 import Tratamientos from "./components/Tratamientos";
 import Contacto from "./components/Contacto";
 import Footer from "./components/Footer";
@@ -19,6 +20,7 @@ function App() {
         <Equipo />
         <Filosofia />
         <Instalaciones />
+        <Blanqueamiento />
         <Tratamientos />
         <Contacto />
       </main>
